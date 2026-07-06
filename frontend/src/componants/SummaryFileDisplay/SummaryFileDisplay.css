@@ -1,0 +1,78 @@
+.SummaryFileDisplay {
+    width: 700px;
+    border: 1px solid lightgrey;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px;
+}
+
+.SummaryFileDisplay__title {
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.SummaryFileDisplay__img--container {
+    width: 100%;
+    min-height: 350px;
+    margin-bottom: 100px;
+}
+
+.SummaryFileDisplay__pdfFile {
+    width: 100%;
+    height: 500px;
+    border: 1px solid lightgrey;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgb(234, 234, 234);
+}
+
+.SummaryFileDisplay__extracted--text--title {
+    font-weight: bold;
+}
+
+.SummaryFileDisplay__no-file {
+    width: 100%;
+    min-height: 350px;
+    margin-bottom: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f5f5f5;
+    border: 2px dashed #ccc;
+    border-radius: 10px;
+    color: #666;
+    font-size: 16px;
+}
+
+.SummaryFileDisplay__text-container {
+    margin-top: 10px;
+}
+
+.SummaryFileDisplay__extracted--text {
+    font-size: 14px;
+    padding: 20px;
+    color: #333333;
+    max-height: 200px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    white-space: pre-wrap;
+    box-sizing: border-box;
+}
+
+.SummaryFileDisplay__warning {
+    padding: 20px;
+    background-color: #fff3cd;
+    border: 1px solid #ffeaa7;
+    border-radius: 8px;
+    color: #856404;
+}
+
+.SummaryFileDisplay__warning p {
+    margin: 0 0 10px 0;
+}
+
+.SummaryFileDisplay__warning em {
+    font-style: italic;
+    color: #6c5ce7;
+}

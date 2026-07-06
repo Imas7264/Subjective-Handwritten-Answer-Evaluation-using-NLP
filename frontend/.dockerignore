@@ -1,0 +1,15 @@
+node_modules/
+dist/
+dist-ssr/
+
+*.log
+npm-debug.log*
+
+.env
+.env.*
+
+.git/
+.gitignore
+
+.vscode/
+.idea/
