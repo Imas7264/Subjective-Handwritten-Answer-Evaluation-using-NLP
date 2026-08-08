@@ -119,8 +119,8 @@ Before running this project, ensure you have the following installed:
 ### 1. Clone the Repository
 
 ``` bash
-git clone https://github.com/Luckyhunt/Answer-check-using-NLP.git
-cd Answer-check-using-NLP
+git clone https://github.com/Imas7264/Subjective-Handwritten-Answer-Evaluation-using-NLP.git
+cd Subjective-Handwritten-Answer-Evaluation-using-NLP
 ```
 
 ### 2. Configure the Gemini API Key
@@ -421,8 +421,8 @@ issue in the repository.
 ## 🎯 Quick Start Guide
 
 ``` bash
-git clone https://github.com/Luckyhunt/Answer-check-using-NLP.git
-cd Answer-check-using-NLP
+git clone https://github.com/Imas7264/Subjective-Handwritten-Answer-Evaluation-using-NLP.git
+cd Subjective-Handwritten-Answer-Evaluation-using-NLP
 ```
 
 Create `.env` in the project root:
